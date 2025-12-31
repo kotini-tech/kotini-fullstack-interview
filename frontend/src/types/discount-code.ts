@@ -20,4 +20,3 @@ export interface ValidateDiscountCodeResponse {
   valid: boolean;
   message?: string;
 }
-

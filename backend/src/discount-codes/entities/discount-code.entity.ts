@@ -22,4 +22,3 @@ export class DiscountCode {
     this.createdAt = new Date();
   }
 }
-

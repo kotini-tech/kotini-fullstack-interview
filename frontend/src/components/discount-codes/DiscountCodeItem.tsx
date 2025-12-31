@@ -4,4 +4,3 @@
 // - Display code information (code, discount percent, expiration, usage)
 // - Show validation status (expired, usage limit reached, etc.)
 // - Have clear, well-defined props interface
-

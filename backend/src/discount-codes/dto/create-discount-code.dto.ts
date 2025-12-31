@@ -5,4 +5,3 @@ export class CreateDiscountCodeDto {
   expiresAt: string; // ISO date string
   maxUsage: number;
 }
-

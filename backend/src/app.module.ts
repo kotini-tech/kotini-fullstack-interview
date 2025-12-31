@@ -5,4 +5,3 @@ import { DiscountCodesModule } from './discount-codes/discount-codes.module';
   imports: [DiscountCodesModule],
 })
 export class AppModule {}
-

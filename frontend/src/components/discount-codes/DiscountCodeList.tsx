@@ -18,7 +18,15 @@ export function DiscountCodeList({ codes }: DiscountCodeListProps) {
       <h2>Discount Codes</h2>
       <ul style={{ listStyle: 'none', padding: 0 }}>
         {codes.map((code) => (
-          <li key={code.id} style={{ marginBottom: '1rem', padding: '1rem', border: '1px solid #ccc', borderRadius: '4px' }}>
+          <li
+            key={code.id}
+            style={{
+              marginBottom: '1rem',
+              padding: '1rem',
+              border: '1px solid #ccc',
+              borderRadius: '4px',
+            }}
+          >
             {/* TODO: Extract this into a DiscountCodeItem component */}
             <div>
               <strong>Code:</strong> {code.code}
@@ -27,7 +35,8 @@ export function DiscountCodeList({ codes }: DiscountCodeListProps) {
               <strong>Discount:</strong> {code.discountPercent}%
             </div>
             <div>
-              <strong>Expires:</strong> {new Date(code.expiresAt).toLocaleString()}
+              <strong>Expires:</strong>{' '}
+              {new Date(code.expiresAt).toLocaleString()}
             </div>
             <div>
               <strong>Usage:</strong> {code.currentUsage} / {code.maxUsage}
@@ -38,4 +47,3 @@ export function DiscountCodeList({ codes }: DiscountCodeListProps) {
     </div>
   );
 }
-

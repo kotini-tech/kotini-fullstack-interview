@@ -14,8 +14,9 @@ export function Input({ label, ...props }: InputProps) {
           />
         </label>
       )}
-      {!label && <input {...props} style={{ padding: '0.5rem', ...props.style }} />}
+      {!label && (
+        <input {...props} style={{ padding: '0.5rem', ...props.style }} />
+      )}
     </div>
   );
 }
-
